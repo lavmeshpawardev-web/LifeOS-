@@ -1,0 +1,65 @@
+/* Import Google Fonts */
+
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+
+:root {
+  /* COLORS */
+
+  --primary-black: #0b0e17;
+  --color-lightblack: #111827;
+  --color-darkblue: #171c2f;
+  --color-light-darkblue: #282f4971;
+  --color-lightgreen: #66ff99;
+  --color-purpule: #b46def;
+  --color-light-purpule:#aa41ffb3;
+  --color-lightblue: #00e5ff;
+  --color-white: #ffffff;
+  --color-light-white: #ffffff3e;
+  --color-gray: #b0b5c0;
+  --color-soft-green:#9DFF9A;
+  --color-neon-green:#66FF66;
+  --color-orange:#ffb938;
+  --color-light-pink:#ff9bac;
+  --color-light-cyan:#68ffff;
+  --color-light:#44ffbe;
+
+  /* COntent colors */
+
+  --font-neon-green:#66FF66;
+  --font-bright-green:#73F56B;
+  --font-soft-green:#9DFF9A;
+  --font-light-white:#ffffffa8;
+  --font-color:green;
+  --font-color:green;
+  --font-color:green;
+
+  /* TYPHOGRAPHY */
+
+  --ff-mono: "JetBrains Mono", monospace;
+
+  /* FONTSIZE */
+
+  --fs-xs: 0.75rem; /* 12px */
+  --fs-sm: 0.875rem; /* 14px */
+  --fs-base: 1rem; /* 16px */
+  --fs-md: 1.125rem; /* 18px */
+  --fs-lg: 1.25rem; /* 20px */
+  --fs-xl: 1.5rem; /* 24px */
+  --fs-2xl: 2rem; /* 32px */
+  --fs-3xl: 2.5rem; /* 40px */
+  --fs-4xl: 3rem; /* 48px */
+  --fs-5xl: 4rem; /* 64px */
+}
+
+/* NAVBAR Colors */
+
+:root{
+
+    --icon-white: #F5F5F5;
+    --icon-yellow: #FFD54A;
+    --icon-purple: #C77DFF;
+    --icon-green: #66FF66;
+    --icon-cyan: #43F5F2;
+    --icon-blue: #56B6FF;
+
+}
