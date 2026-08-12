@@ -17,11 +17,12 @@
   --color-light-white: #ffffff3e;
   --color-gray: #b0b5c0;
   --color-soft-green:#9DFF9A;
-  --color-neon-green:#66FF66;
+  --color-neon-green:#66ff66;
   --color-orange:#ffb938;
   --color-light-pink:#ff9bac;
   --color-light-cyan:#68ffff;
   --color-light:#44ffbe;
+  --color-light-blue:rgba(65, 65, 255, 0.705);
 
   /* COntent colors */
 
@@ -30,8 +31,7 @@
   --font-soft-green:#9DFF9A;
   --font-light-white:#ffffffa8;
   --font-color:green;
-  --font-color:green;
-  --font-color:green;
+  
 
   /* TYPHOGRAPHY */
 
