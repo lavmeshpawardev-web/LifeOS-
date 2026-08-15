@@ -6,7 +6,7 @@
 main {
   width: 100%;
   height: 100vh;
-  background-color: var(--color-darkblue);
+  background-color: var(--primary-black);
   display: flex;
   justify-content: center;
   flex-direction: column;
@@ -73,7 +73,7 @@ main .Time {
   width: 820px;
   height: 150px;
   border: 1px solid var(--color-light-white);
-  background-color: var(--color-light-darkblue);
+  background-color: var(--primary-black);
   border-radius: 20px;
   display: flex;
   flex-direction: column;
@@ -84,6 +84,9 @@ main .Time {
   display: flex;
   justify-content: start;
   align-items: center;
+}
+#ed-box-1{
+  background-color: rgba(67, 0, 90, 0.481);
 }
 .ed-inner-box .logo {
   width: 200px;
@@ -199,9 +202,8 @@ nav .small-box {
 }
 .system-nav {
   width: 100%;
-  height: 11%;
+  height: 12%;
   border-top: 1px solid rgb(249, 246, 246);
-  padding-top: 20px;
   display: flex;
   align-items: center;
   gap: 20px;
